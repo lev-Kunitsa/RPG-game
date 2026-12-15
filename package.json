@@ -1,0 +1,28 @@
+{
+  "name": "rpg-game",
+  "version": "1.0.0",
+  "description": "Учебная RPG-игра с персонажами и пошаговыми сражениями",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel src -d dist",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "rpg",
+    "game",
+    "characters"
+  ],
+  "author": "lev-Kunitsa",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/cli": "^7.24.7",
+    "@babel/core": "^7.24.7",
+    "@babel/preset-env": "^7.24.7",
+    "eslint": "^8.57.1",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.31.0"
+  },
+  "dependencies": {
+    "core-js": "^3.37.1"
+  }
+}
