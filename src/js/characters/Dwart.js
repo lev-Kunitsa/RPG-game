@@ -1,4 +1,3 @@
-import Warrior from './Warrior';
-import Axe from '../weapons/Axe';
+import Dwarf from './Dwarf';
 
-export default class Dwart extends Warrior {}
+export default Dwarf;

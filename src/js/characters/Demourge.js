@@ -1,4 +1,3 @@
-import Mage from './Mage';
-import StormStaff from '../weapons/StormStaff';
+import Demiurge from './Demiurge';
 
-export default class Demourge extends Mage {}
+export default Demiurge;

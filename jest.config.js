@@ -1,6 +1,6 @@
 module.exports = {
   testEnvironment: 'node',
-  collectCoverageFrom: ['src/js/weapons/*.js'],
+  collectCoverageFrom: ['src/js/**/*.js', '!src/js/**/*.test.js'],
   coverageThreshold: {
     global: {
       statements: 70,

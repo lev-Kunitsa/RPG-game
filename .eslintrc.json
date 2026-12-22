@@ -3,23 +3,20 @@
   "extends": "airbnb-base",
   "env": {
     "es2021": true,
-    "node": true
+    "node": true,
+    "browser": true
   },
-  "overrides": [
-    {
-      "files": [
-        "src/js/characters/*.js",
-        "src/js/game.js"
-      ],
-      "rules": {
-        "no-unused-vars": [
-          "error",
-          {
-            "varsIgnorePattern": "^(Arm|Knife|Bow|Sword|Staff|Axe|LongBow|StormStaff|Archer|Warrior|Mage|Dwart|Crossbowman|Demourge)$"
-          }
+  "rules": {
+    "no-console": [
+      "error",
+      {
+        "allow": [
+          "info"
         ]
       }
-    },
+    ]
+  },
+  "overrides": [
     {
       "files": [
         "**/*.test.js"
