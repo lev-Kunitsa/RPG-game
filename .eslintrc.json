@@ -4,5 +4,29 @@
   "env": {
     "es2021": true,
     "node": true
-  }
+  },
+  "overrides": [
+    {
+      "files": [
+        "src/js/characters/*.js",
+        "src/js/game.js"
+      ],
+      "rules": {
+        "no-unused-vars": [
+          "error",
+          {
+            "varsIgnorePattern": "^(Arm|Knife|Bow|Sword|Staff|Axe|LongBow|StormStaff|Archer|Warrior|Mage|Dwart|Crossbowman|Demourge)$"
+          }
+        ]
+      }
+    },
+    {
+      "files": [
+        "**/*.test.js"
+      ],
+      "env": {
+        "jest": true
+      }
+    }
+  ]
 }
